@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Quy chế cộng tác viên giảng dạy | Trung tâm Anh ngữ</title>
+<style>
+:root{--navy:#142b49;--blue:#2563eb;--pale:#edf5ff;--ink:#253449;--muted:#64748b;--line:#dce5ef;--bg:#f3f6fa;--green:#087f5b;--gold:#9a6700}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.72 Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.shell{max-width:1160px;margin:auto;padding:32px 22px 65px}.hero{background:linear-gradient(120deg,#102541,#194d7b 70%,#2878a9);color:white;border-radius:24px;padding:43px 48px;position:relative;overflow:hidden;box-shadow:0 16px 40px #16324f20}
+.hero:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff25;border-radius:50%;right:-95px;top:-155px;box-shadow:0 0 0 38px #ffffff0b,0 0 0 76px #ffffff08}
+.kicker{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:800;color:#cbe5ff}.hero h1{font-size:clamp(28px,4vw,43px);line-height:1.18;margin:12px 0}.hero p{max-width:800px;color:#e2effc;margin:0}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.chip{font-size:12px;padding:6px 12px;border:1px solid #ffffff42;border-radius:99px;background:#ffffff12}
+.actions{display:flex;justify-content:flex-end;gap:9px;margin:16px 0}.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--navy);color:white;font-weight:700;cursor:pointer}.btn.light{background:white;border:1px solid var(--line);color:var(--navy)}
+.layout{display:grid;grid-template-columns:255px minmax(0,1fr);gap:23px;align-items:start}.side{position:sticky;top:16px;background:white;border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:0 5px 18px #19395808}.side b{display:block;color:var(--navy);margin:0 0 8px}.side a{display:block;color:#526176;padding:6px 8px;border-radius:8px;font-size:13px;text-decoration:none}.side a:hover{background:var(--pale);color:var(--blue)}
+main{min-width:0}.intro,.section{background:white;border:1px solid var(--line);border-radius:17px;padding:25px 29px;margin-bottom:16px;box-shadow:0 5px 18px #19395808}.intro{border-left:4px solid var(--blue)}.section h2{font-size:21px;line-height:1.3;color:var(--navy);margin:0 0 15px}.section h3{font-size:16px;color:#19456d;margin:21px 0 7px}.section p{margin:8px 0}.section ul,.section ol{padding-left:22px;margin:8px 0}.section li{padding:3px 0}.n{display:inline-grid;place-items:center;width:31px;height:31px;border-radius:9px;background:var(--pale);color:var(--blue);font-size:14px;margin-right:9px}
+table{width:100%;border-collapse:collapse;margin:13px 0;font-size:14px}td,th{border:1px solid var(--line);padding:10px 11px;text-align:left;vertical-align:top}th{background:#f0f5fb;color:#1a4168}
+.note,.warn,.good{padding:13px 15px;border-radius:11px;margin:13px 0}.note{background:#eff6ff;border:1px solid #cfe2ff}.warn{background:#fff8e8;border:1px solid #f1dfae}.good{background:#effaf4;border:1px solid #c9ead8}
+.small{font-size:13px;color:var(--muted)}.steps{list-style:none;padding:0!important;counter-reset:s}.steps li{counter-increment:s;position:relative;padding:0 0 13px 42px!important}.steps li:before{content:counter(s);position:absolute;left:0;top:2px;width:27px;height:27px;display:grid;place-items:center;border-radius:50%;background:var(--pale);color:var(--blue);font-weight:800}
+.footer{text-align:center;color:var(--muted);font-size:12px;padding:22px}
+@media(max-width:820px){.layout{grid-template-columns:1fr}.side{position:static}.side nav{columns:2}.hero{padding:30px 24px}.intro,.section{padding:21px 19px}}
+@media print{body{background:white;font-size:10.5pt}.shell{padding:0;max-width:none}.hero{border-radius:0;box-shadow:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}.layout{display:block}.side,.actions{display:none}.intro,.section{box-shadow:none;break-inside:avoid}.section h2{break-after:avoid}.footer{padding:10px}}
+</style></head>
+<body><div class="shell">
+<header class="hero">
+ <div class="kicker">Teacher & collaborator handbook · Quy chế giảng dạy</div>
+ <h1>QUY CHẾ CỘNG TÁC VIÊN GIẢNG DẠY</h1>
+ <p>Quy định về hợp tác, phân công lớp, thù lao, lịch dạy, nghỉ và dạy bù, tiêu chuẩn chuyên môn và đánh giá chất lượng dành cho đội ngũ giáo viên của Trung tâm Anh ngữ trực tuyến.</p>
+ <div class="chips"><span class="chip">Quy mô dự kiến: 3–5 giáo viên</span><span class="chip">Mô hình: cộng tác theo lớp được phân công</span><span class="chip">Thời lượng chuẩn: 60 phút/buổi</span><span class="chip">Phiên bản 1.0</span></div>
+</header>
+<div class="actions"><button class="btn light" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑ Lên đầu trang</button><button class="btn" onclick="window.print()">In / Lưu PDF</button></div>
+<div class="layout">
+<aside class="side"><b>MỤC LỤC</b><nav>
+<a href="#scope">01. Phạm vi & nguyên tắc</a><a href="#contract">02. Hợp đồng hợp tác</a><a href="#pay">03. Thù lao theo giờ</a><a href="#bonus">04. Thưởng & xử lý vi phạm</a><a href="#assign">05. Phân công lớp</a><a href="#schedule">06. Nghỉ, đổi lịch, dạy bù</a><a href="#quality">07. Đánh giá giảng dạy</a><a href="#duties">08. Trách nhiệm giáo viên</a><a href="#center">09. Trách nhiệm Trung tâm</a><a href="#process">10. Quy trình phối hợp</a><a href="#forms">11. Biểu mẫu quản lý</a><a href="#legal">12. Lưu ý pháp lý</a></nav></aside>
+<main>
+<section class="intro" id="scope">
+<strong>Mục đích và nguyên tắc áp dụng</strong>
+<p>Quy chế này là khung quản lý nội bộ dành cho đội ngũ giáo viên Việt Nam làm việc theo lịch/lớp được Trung tâm phân công. Trung tâm dự kiến sử dụng khoảng 3–5 giáo viên trong giai đoạn đầu; giáo viên có thể nhận lớp theo nhu cầu tuyển sinh, không mặc nhiên phải có số giờ dạy cố định nếu thỏa thuận không quy định khác.</p>
+<div class="note"><strong>Nguyên tắc cốt lõi:</strong> rõ việc – rõ lịch – rõ đơn giá – rõ xác nhận giờ dạy – rõ tiêu chuẩn chất lượng. Mọi thay đổi về thù lao, lịch dạy hoặc phạm vi công việc cần được thông báo và xác nhận qua kênh có thể lưu vết.</div>
+<p class="small">Tài liệu này đi cùng hợp đồng/thỏa thuận riêng của từng giáo viên. Nếu có khác biệt, hai bên cần rà soát và thống nhất bằng văn bản, bảo đảm không trái quy định pháp luật.</p>
+</section>
+
+<section class="section"><h2><span class="n">01</span>Phạm vi công việc và tiêu chuẩn chung</h2>
+<ul>
+<li>Áp dụng với giáo viên được Trung tâm tuyển chọn để giảng dạy trực tuyến cho học viên trẻ em, học sinh THCS/THPT và người lớn theo năng lực, kinh nghiệm và lớp được giao.</li>
+<li>Loại lớp có thể gồm 1-1, nhóm nhỏ và lớp nhóm; thời lượng tiêu chuẩn hiện tại là 60 phút/buổi, trừ khi lịch lớp xác nhận khác.</li>
+<li>Giáo viên chỉ nhận lớp phù hợp chuyên môn, trình độ, lịch cá nhân và điều kiện thiết bị; có quyền phản hồi hoặc từ chối lớp mới trước khi xác nhận nhận lớp.</li>
+<li>Giáo viên tuân thủ chuẩn mực nghề nghiệp, bảo mật dữ liệu, tôn trọng học viên và không phân biệt đối xử.</li>
+</ul></section>
+
+<section class="section" id="contract"><h2><span class="n">02</span>Hợp đồng cộng tác hoặc hợp đồng lao động</h2>
+<h3>2.1. Nguyên tắc lựa chọn đúng loại hợp đồng</h3>
+<p>Trung tâm và giáo viên phải xác định loại quan hệ hợp tác dựa trên cách làm việc thực tế, không chỉ dựa vào tên gọi “cộng tác viên”. Trường hợp thỏa thuận có việc làm được trả công/tiền lương và có sự quản lý, điều hành, giám sát của một bên thì có thể được xác định là hợp đồng lao động theo quy định pháp luật, dù văn bản mang tên khác.</p>
+<div class="warn"><strong>Điểm cần đặc biệt lưu ý:</strong> việc gọi giáo viên là “CTV” không tự động loại trừ nghĩa vụ của bên sử dụng lao động. Nếu Trung tâm quyết định chặt chẽ giờ làm, phương thức làm việc, giám sát thường xuyên và quản lý như quan hệ nhân viên, cần rà soát để ký đúng loại hợp đồng và thực hiện nghĩa vụ tương ứng.</div>
+<h3>2.2. Hồ sơ và nội dung tối thiểu</h3>
+<ul>
+<li>Thông tin định danh và liên hệ của hai bên; thông tin tài khoản nhận thanh toán.</li>
+<li>Phạm vi công việc: nhóm học viên, môn/lĩnh vực, loại lớp, nhiệm vụ trước – trong – sau buổi học.</li>
+<li>Thời hạn hợp tác; cơ chế nhận lớp; thời gian báo trước khi ngừng nhận lớp hoặc chấm dứt hợp tác.</li>
+<li>Đơn giá, cách tính thời lượng, chu kỳ đối soát và thanh toán; nguyên tắc thưởng và xử lý vi phạm.</li>
+<li>Quy định về học liệu, quyền sử dụng tài liệu, bảo mật, dữ liệu cá nhân, ghi âm/ghi hình và giải quyết tranh chấp.</li>
+</ul>
+<h3>2.3. Lưu trữ và sửa đổi</h3>
+<p>Mỗi bên được giữ một bản hợp đồng/thỏa thuận và phụ lục liên quan. Mọi sửa đổi về mức thù lao, loại công việc hoặc điều kiện hợp tác cần lập thành văn bản hoặc thông điệp điện tử có thể tra cứu.</p></section>
+
+<section class="section" id="pay"><h2><span class="n">03</span>Quy định thù lao theo giờ giảng dạy</h2>
+<h3>3.1. Khung thù lao dự kiến</h3>
+<table><thead><tr><th>Nhóm giáo viên</th><th>Đơn giá dự kiến</th><th>Căn cứ xếp mức</th></tr></thead><tbody>
+<tr><td>Giáo viên đáp ứng tiêu chuẩn cơ bản</td><td><strong>50.000–60.000 VNĐ/giờ</strong></td><td>Năng lực tiếng Anh, khả năng truyền đạt, mức độ chuẩn bị và kinh nghiệm phù hợp lớp.</td></tr>
+<tr><td>Giáo viên có năng lực/kinh nghiệm tốt</td><td><strong>60.000–70.000 VNĐ/giờ</strong></td><td>Chuyên môn vững, quản lý lớp tốt, phản hồi tích cực và thực hiện hồ sơ đầy đủ.</td></tr>
+<tr><td>Giáo viên có năng lực nổi bật hoặc lớp yêu cầu cao</td><td><strong>70.000–75.000 VNĐ/giờ</strong></td><td>Kết quả giảng dạy tốt, xử lý lớp hiệu quả, đáp ứng yêu cầu chuyên môn đặc thù.</td></tr>
+</tbody></table>
+<p class="small">Đây là khung nội bộ dự kiến theo định hướng ngân sách đã lựa chọn; đơn giá chính thức phải được ghi cụ thể trong hợp đồng hoặc phụ lục phân công. Không tự động áp dụng mức cao nhất cho mọi lớp.</p>
+<h3>3.2. Cách tính giờ dạy</h3>
+<ul>
+<li>Một buổi tiêu chuẩn là 60 phút. Thời gian bắt đầu/kết thúc căn cứ lịch lớp và dữ liệu điểm danh hoặc xác nhận buổi học.</li>
+<li>Nếu buổi học có thời lượng khác 60 phút, thù lao được quy đổi theo số phút giảng dạy thực tế đã được phân công và xác nhận, theo công thức: <strong>Thù lao buổi = đơn giá giờ × số phút được tính / 60</strong>.</li>
+<li>Thời gian chuẩn bị bài, chấm bài, họp chuyên môn hoặc làm báo cáo chỉ được tính thù lao riêng khi đã được Trung tâm giao nhiệm vụ và hai bên thống nhất cách tính.</li>
+<li>Buổi bị hủy, học viên vắng hoặc lỗi kết nối được xử lý theo mục 06; không tự ý tính hoặc loại trừ giờ dạy khi chưa đối soát nguyên nhân và chính sách đã thỏa thuận.</li>
+</ul>
+<h3>3.3. Đối soát và thanh toán</h3>
+<ol>
+<li>Giáo viên cập nhật báo cáo sau buổi học theo mẫu, gồm lớp, ngày, giờ bắt đầu/kết thúc, tình trạng tham gia và ghi chú cần thiết.</li>
+<li>Quản lý học vụ kiểm tra lịch phân công, điểm danh và xác nhận hoàn thành buổi dạy.</li>
+<li>Trung tâm gửi bảng đối soát theo chu kỳ từ ngày 01 đến ngày cuối tháng (hoặc chu kỳ được thỏa thuận).</li>
+<li>Giáo viên phản hồi sai lệch trong vòng 03 ngày làm việc kể từ khi nhận bảng đối soát.</li>
+<li>Trung tâm thanh toán vào ngày [05–10] của tháng kế tiếp qua phương thức đã thống nhất; nếu có thay đổi phải thông báo trước.</li>
+</ol>
+<div class="note"><strong>Bảng kê thù lao nên thể hiện:</strong> số buổi, số phút được tính, đơn giá áp dụng, khoản thưởng (nếu có), khoản điều chỉnh có căn cứ, tổng tiền và ngày thanh toán.</div>
+<h3>3.4. Thuế và chứng từ</h3>
+<p>Việc khấu trừ, kê khai và chứng từ thu nhập thực hiện theo tư cách pháp lý của các bên, loại hợp đồng và quy định thuế tại thời điểm chi trả. Trung tâm cần thông báo rõ khoản chi trả là trước hay sau khấu trừ (nếu có), đồng thời cung cấp chứng từ/bảng kê phù hợp.</p></section>
+
+<section class="section" id="bonus"><h2><span class="n">04</span>Chính sách thưởng và xử lý vi phạm</h2>
+<h3>4.1. Thưởng khuyến khích</h3>
+<table><thead><tr><th>Hạng mục</th><th>Tiêu chí gợi ý</th><th>Mức thưởng</th></tr></thead><tbody>
+<tr><td>Thưởng chất lượng</td><td>Đạt mức đánh giá tốt liên tục, phản hồi tích cực có căn cứ, tiến bộ học viên được ghi nhận.</td><td>[Điền mức thưởng]</td></tr>
+<tr><td>Thưởng trách nhiệm</td><td>Đúng giờ, báo cáo đầy đủ, phối hợp tốt, không bỏ sót công việc học vụ.</td><td>[Điền mức thưởng]</td></tr>
+<tr><td>Thưởng đóng góp</td><td>Đề xuất học liệu, cải tiến hoạt động lớp hoặc hỗ trợ chuyên môn được áp dụng.</td><td>[Điền mức thưởng]</td></tr>
+<tr><td>Thưởng theo dự án/lớp đặc biệt</td><td>Hoàn thành nhiệm vụ bổ sung đã được giao và thống nhất trước.</td><td>Theo thỏa thuận</td></tr>
+</tbody></table>
+<p>Thưởng là khoản khuyến khích theo tiêu chí được công bố trước kỳ đánh giá. Trung tâm ghi rõ điều kiện, kỳ xét, người phê duyệt và thời điểm chi trả; không hứa thưởng hồi tố theo tiêu chí chưa từng được thông báo.</p>
+<h3>4.2. Nhắc nhở và biện pháp khắc phục</h3>
+<ul>
+<li>Lần đầu vi phạm nhẹ: trao đổi, nhắc nhở và thống nhất cách khắc phục.</li>
+<li>Tái diễn hoặc ảnh hưởng đến học viên: lập ghi nhận sự việc, yêu cầu giải trình và xây dựng thời hạn cải thiện.</li>
+<li>Vi phạm nghiêm trọng như tiết lộ dữ liệu, tự ý bỏ lớp, có hành vi không phù hợp với học viên: tạm dừng phân công lớp trong thời gian xác minh khi cần thiết, bảo đảm quyền giải trình và xử lý theo hợp đồng/quy định pháp luật.</li>
+<li>Chấm dứt hợp tác chỉ thực hiện theo điều kiện, căn cứ và thời hạn báo trước đã thỏa thuận hoặc theo quy định pháp luật tương ứng.</li>
+</ul>
+<div class="warn"><strong>Không áp dụng “phạt tiền” hoặc tự ý cắt lương để thay cho xử lý kỷ luật lao động.</strong> Nếu quan hệ thực tế là quan hệ lao động, pháp luật lao động nghiêm cấm phạt tiền, cắt lương thay việc xử lý kỷ luật. Đối với hợp đồng dịch vụ/cộng tác độc lập, mọi khoản bồi thường hoặc trách nhiệm vật chất cũng cần có căn cứ, thiệt hại thực tế (nếu pháp luật yêu cầu), thỏa thuận hợp lệ và quy trình xác minh; không đặt ra khoản phạt tùy tiện.</div></section>
+
+<section class="section" id="assign"><h2><span class="n">05</span>Quy trình phân công lớp</h2>
+<h3>5.1. Điều kiện trước khi nhận lớp</h3>
+<ul>
+<li>Giáo viên đã hoàn tất bước tuyển chọn, trao đổi chuyên môn và hồ sơ/hợp đồng cần thiết.</li>
+<li>Quản lý học vụ cung cấp thông tin lớp: độ tuổi, trình độ, mục tiêu, sĩ số, giáo trình, lịch, nền tảng, thời lượng, đơn giá và yêu cầu đặc biệt.</li>
+<li>Giáo viên xác nhận có thể đảm nhận lịch và đáp ứng chuyên môn trước khi lớp được chốt.</li>
+</ul>
+<h3>5.2. Các bước phân công</h3>
+<ol class="steps">
+<li><strong>Tiếp nhận nhu cầu lớp:</strong> quản lý học vụ ghi nhận lịch, cấp độ, mục tiêu và hình thức lớp.</li>
+<li><strong>Đối chiếu giáo viên:</strong> xem xét năng lực, kinh nghiệm, đánh giá gần nhất, lịch trống và mức thù lao.</li>
+<li><strong>Gửi đề nghị nhận lớp:</strong> gửi thông tin lớp và điều kiện cụ thể để giáo viên cân nhắc.</li>
+<li><strong>Xác nhận:</strong> giáo viên phản hồi nhận/từ chối; chỉ phân công chính thức sau khi hai bên xác nhận.</li>
+<li><strong>Bàn giao:</strong> gửi hồ sơ học viên ở mức cần thiết, giáo trình, mục tiêu, lịch và hướng dẫn báo cáo.</li>
+<li><strong>Theo dõi:</strong> quản lý học vụ kiểm tra buổi đầu, hỗ trợ vấn đề phát sinh và ghi nhận chất lượng.</li>
+</ol>
+<h3>5.3. Nguyên tắc phân lớp công bằng</h3>
+<ul>
+<li>Phân công dựa trên năng lực phù hợp, lịch sẵn sàng, tính liên tục của lớp và chất lượng giảng dạy.</li>
+<li>Không cam kết số giờ dạy tối thiểu nếu hợp đồng không quy định; đồng thời không yêu cầu giáo viên giữ lịch độc quyền nếu chưa có thỏa thuận rõ.</li>
+<li>Thay giáo viên giữa khóa cần có lý do phù hợp, bàn giao tiến độ và thông báo cho học viên/phụ huynh.</li>
+</ul></section>
+
+<section class="section" id="schedule"><h2><span class="n">06</span>Quy định nghỉ, đổi lịch và dạy bù</h2>
+<h3>6.1. Giáo viên xin nghỉ</h3>
+<ul>
+<li>Thông báo cho quản lý học vụ ngay khi biết không thể dạy; thời hạn tiêu chuẩn đề xuất là ít nhất 24 giờ trước buổi học.</li>
+<li>Thông báo phải nêu lớp, ngày/giờ, lý do ở mức cần thiết và đề xuất lịch dạy bù hoặc phương án bàn giao.</li>
+<li>Trường hợp khẩn cấp, ốm đau hoặc sự kiện bất khả kháng, giáo viên thông báo sớm nhất có thể và phối hợp tìm phương án thay thế.</li>
+<li>Không tự ý nhờ người khác dạy thay khi chưa được Trung tâm phê duyệt và xác minh năng lực.</li>
+</ul>
+<h3>6.2. Đổi lịch và dạy bù</h3>
+<ul>
+<li>Mọi thay đổi phải được quản lý học vụ xác nhận trước khi thông báo chính thức cho học viên/phụ huynh.</li>
+<li>Lịch bù cần thống nhất với học viên/phụ huynh, giáo viên và người quản lý lớp; ghi rõ ngày, giờ, thời lượng và giáo viên phụ trách.</li>
+<li>Buổi dạy bù được ghi nhận như buổi dạy thông thường khi hoàn thành đúng thời lượng và được xác nhận.</li>
+<li>Không tự ý gộp nhiều buổi, rút ngắn thời lượng hoặc chuyển sang hình thức khác nếu chưa được duyệt.</li>
+</ul>
+<h3>6.3. Học viên nghỉ hoặc vắng</h3>
+<ul>
+<li>Giáo viên ghi nhận tình trạng tham gia và báo quản lý học vụ; không tự quyết định hoàn phí hoặc bảo lưu cho học viên.</li>
+<li>Với lớp 1-1, xử lý buổi vắng theo chính sách học viên và thỏa thuận lớp đã được thông báo trước.</li>
+<li>Với lớp nhóm, giáo viên vẫn thực hiện buổi học theo lịch nếu lớp được xác nhận diễn ra; cập nhật nội dung để học viên vắng có thể theo kịp trong phạm vi hợp lý.</li>
+<li>Nếu toàn bộ lớp hủy hoặc không thể học do quyết định của Trung tâm, quản lý học vụ xác nhận việc tính giờ dạy và phương án bù theo thỏa thuận với giáo viên.</li>
+</ul>
+<h3>6.4. Đi muộn, kết nối lỗi hoặc kết thúc sớm</h3>
+<p>Giáo viên chủ động kiểm tra thiết bị trước giờ dạy, vào lớp sớm khoảng 5 phút và thông báo ngay khi có sự cố. Nếu lỗi từ phía giáo viên làm mất thời lượng, cần đề xuất dạy bù phần thiếu hoặc phương án khắc phục được quản lý phê duyệt. Không tự ý kết thúc buổi học trước giờ.</p></section>
+
+<section class="section" id="quality"><h2><span class="n">07</span>Quy trình đánh giá chất lượng giảng dạy</h2>
+<h3>7.1. Tiêu chí đánh giá</h3>
+<table><thead><tr><th>Nhóm tiêu chí</th><th>Nội dung quan sát</th><th>Tỷ trọng tham khảo</th></tr></thead><tbody>
+<tr><td>Chuyên môn & độ chính xác</td><td>Kiến thức đúng, giải thích dễ hiểu, phát âm/ngôn ngữ mẫu phù hợp cấp độ.</td><td>25%</td></tr>
+<tr><td>Phương pháp & tổ chức lớp</td><td>Mục tiêu rõ, hoạt động phù hợp, phân bổ thời gian, kiểm tra mức độ hiểu bài.</td><td>25%</td></tr>
+<tr><td>Tương tác & quản lý lớp</td><td>Khuyến khích học viên tham gia, phản hồi tích cực, xử lý tình huống phù hợp.</td><td>20%</td></tr>
+<tr><td>Chuẩn bị & thực hiện quy trình</td><td>Đúng giờ, chuẩn bị tài liệu, cập nhật điểm danh và báo cáo sau buổi.</td><td>20%</td></tr>
+<tr><td>Phối hợp & thái độ nghề nghiệp</td><td>Giao tiếp chuyên nghiệp, bảo mật, tiếp nhận góp ý và phối hợp với Trung tâm.</td><td>10%</td></tr>
+</tbody></table>
+<p class="small">Tỷ trọng trên là khung tham khảo để Trung tâm điều chỉnh. Không đánh giá giáo viên chỉ dựa trên một phản hồi đơn lẻ hoặc kết quả học tập của học viên mà không xem xét các yếu tố liên quan.</p>
+<h3>7.2. Chu kỳ đánh giá</h3>
+<ul>
+<li>Giai đoạn đầu: theo dõi sát 2–4 buổi đầu hoặc tháng đầu tiên để hỗ trợ giáo viên mới.</li>
+<li>Định kỳ: tổng hợp theo tháng hoặc mỗi 4–8 tuần tùy số lớp và số giờ dạy.</li>
+<li>Đột xuất: khi có phản ánh cụ thể, dấu hiệu ảnh hưởng đến an toàn học viên hoặc chất lượng lớp.</li>
+</ul>
+<h3>7.3. Quy trình đánh giá và cải thiện</h3>
+<ol class="steps">
+<li><strong>Thu thập thông tin:</strong> dự giờ/quan sát phù hợp, báo cáo lớp, phản hồi học viên/phụ huynh và tiến độ học tập.</li>
+<li><strong>Đối chiếu tiêu chí:</strong> sử dụng cùng một thang đánh giá, có ví dụ và minh chứng cụ thể.</li>
+<li><strong>Trao đổi riêng:</strong> chia sẻ điểm tốt, điểm cần cải thiện và lắng nghe giải trình của giáo viên.</li>
+<li><strong>Lập kế hoạch cải thiện:</strong> thống nhất 1–3 mục tiêu cụ thể, nguồn hỗ trợ và thời hạn rà soát.</li>
+<li><strong>Đánh giá lại:</strong> ghi nhận tiến bộ; quyết định tiếp tục phân công, hỗ trợ thêm hoặc điều chỉnh phạm vi lớp.</li>
+</ol>
+<h3>7.4. Thang đánh giá gợi ý</h3>
+<table><thead><tr><th>Điểm</th><th>Mức</th><th>Hướng xử lý</th></tr></thead><tbody>
+<tr><td>90–100</td><td>Rất tốt</td><td>Ưu tiên phân công lớp phù hợp; xem xét thưởng theo quy chế.</td></tr>
+<tr><td>80–89</td><td>Tốt</td><td>Tiếp tục phân công; duy trì các điểm mạnh.</td></tr>
+<tr><td>65–79</td><td>Đạt, cần cải thiện</td><td>Lập kế hoạch hỗ trợ và đánh giá lại sau 2–4 tuần.</td></tr>
+<tr><td>Dưới 65</td><td>Chưa đạt</td><td>Tạm hạn chế lớp mới nếu cần; xác minh nguyên nhân, hỗ trợ và đánh giá lại trước quyết định tiếp theo.</td></tr>
+</tbody></table></section>
+
+<section class="section" id="duties"><h2><span class="n">08</span>Trách nhiệm và chuẩn mực của giáo viên</h2>
+<h3>8.1. Trước buổi học</h3>
+<ul><li>Đọc hồ sơ lớp, mục tiêu và ghi chú bàn giao; chuẩn bị bài phù hợp trình độ, độ tuổi.</li><li>Kiểm tra đường truyền, âm thanh, camera, tài liệu và đường dẫn lớp.</li><li>Không tự ý thay giáo trình hoặc thay đổi mục tiêu khóa học khi chưa trao đổi với quản lý học vụ.</li></ul>
+<h3>8.2. Trong buổi học</h3>
+<ul><li>Đúng giờ, đủ thời lượng; điểm danh và tổ chức hoạt động theo kế hoạch.</li><li>Giao tiếp tôn trọng, kiên nhẫn, không xúc phạm, đe dọa, làm nhục hoặc phân biệt đối xử với học viên.</li><li>Đặc biệt với trẻ em: sử dụng ngôn ngữ phù hợp lứa tuổi; không yêu cầu thông tin riêng tư; không trao đổi riêng ngoài mục đích học tập và quy trình được Trung tâm cho phép.</li><li>Không tự ý ghi âm, ghi hình, chụp màn hình hoặc đăng tải hình ảnh/giọng nói/bài làm của học viên khi chưa có chấp thuận phù hợp.</li></ul>
+<h3>8.3. Sau buổi học</h3>
+<ul><li>Cập nhật điểm danh, nội dung đã dạy, mức độ hoàn thành mục tiêu, bài tập và lưu ý cho buổi tiếp theo.</li><li>Thông báo ngay cho quản lý các sự cố, phản ánh hoặc vấn đề ảnh hưởng đến an toàn và tiến độ học viên.</li><li>Chỉ sử dụng dữ liệu học viên cho công việc được giao; không sao chép, lưu trữ trên thiết bị/tài khoản cá nhân nếu không được phép.</li></ul>
+<h3>8.4. Bảo mật và xung đột lợi ích</h3>
+<ul><li>Không tiết lộ thông tin học viên, phụ huynh, giáo viên khác, học phí, tài liệu nội bộ hoặc dữ liệu vận hành cho người không có thẩm quyền.</li><li>Không tự ý thu tiền, nhận khoản thanh toán riêng hoặc thỏa thuận dịch vụ ngoài quy trình với học viên do Trung tâm giới thiệu.</li><li>Không sử dụng danh sách học viên để lôi kéo chuyển sang dịch vụ riêng; các giới hạn sau khi kết thúc hợp tác phải được quy định hợp lý trong hợp đồng và phù hợp pháp luật.</li></ul></section>
+
+<section class="section" id="center"><h2><span class="n">09</span>Trách nhiệm của Trung tâm</h2>
+<ul>
+<li>Cung cấp thông tin lớp, mục tiêu, lịch, giáo trình và yêu cầu công việc trước khi giáo viên nhận lớp.</li>
+<li>Thanh toán đầy đủ, đúng hạn theo đơn giá và giờ dạy đã xác nhận; cung cấp bảng đối soát rõ ràng.</li>
+<li>Bố trí đầu mối học vụ để hỗ trợ giáo viên và xử lý các vấn đề với học viên/phụ huynh.</li>
+<li>Thông báo tiêu chí đánh giá, quy trình phản hồi và cơ chế xem xét khi giáo viên không đồng ý với kết quả.</li>
+<li>Bảo vệ dữ liệu cá nhân của giáo viên và học viên; chỉ chia sẻ thông tin cần thiết cho việc tổ chức lớp.</li>
+<li>Không yêu cầu giáo viên thực hiện nhiệm vụ ngoài phạm vi đã thỏa thuận mà không trao đổi về thời gian và thù lao tương ứng.</li>
+</ul></section>
+
+<section class="section" id="process"><h2><span class="n">10</span>Quy trình phối hợp và xử lý sự cố</h2>
+<table><thead><tr><th>Tình huống</th><th>Giáo viên thực hiện</th><th>Đầu mối Trung tâm</th></tr></thead><tbody>
+<tr><td>Không thể nhận lớp mới</td><td>Phản hồi từ chối trước khi xác nhận lịch.</td><td>Điều phối sang giáo viên phù hợp khác.</td></tr>
+<tr><td>Xin nghỉ/đổi lịch</td><td>Báo sớm, nêu lớp và đề xuất phương án.</td><td>Phê duyệt, thống nhất với học viên và cập nhật lịch.</td></tr>
+<tr><td>Học viên vắng hoặc có vấn đề</td><td>Điểm danh, ghi nhận, báo quản lý.</td><td>Liên hệ phụ huynh/học viên và quyết định phương án.</td></tr>
+<tr><td>Phản ánh chất lượng</td><td>Hợp tác xác minh, cung cấp thông tin và giải trình.</td><td>Tiếp nhận khách quan, phản hồi và theo dõi cải thiện.</td></tr>
+<tr><td>Sự cố bảo mật/an toàn</td><td>Báo ngay, không tự phát tán thêm dữ liệu.</td><td>Hạn chế truy cập, đánh giá sự cố và triển khai xử lý phù hợp.</td></tr>
+<tr><td>Sai lệch thù lao</td><td>Gửi nội dung đối soát và minh chứng.</td><td>Kiểm tra lịch, xác nhận giờ dạy và điều chỉnh nếu cần.</td></tr>
+</tbody></table>
+<p><strong>Kênh liên hệ nội bộ:</strong> Quản lý học vụ [điền tên/số liên hệ] · Email [điền email] · Nhóm trao đổi chính thức [điền nền tảng].</p></section>
+
+<section class="section" id="forms"><h2><span class="n">11</span>Biểu mẫu quản lý nên sử dụng</h2>
+<ul>
+<li><strong>BM-01 — Hồ sơ giáo viên:</strong> thông tin liên hệ, chuyên môn, kinh nghiệm, chứng chỉ và lịch có thể nhận lớp.</li>
+<li><strong>BM-02 — Phiếu đề nghị/phân công lớp:</strong> thông tin học viên/lớp, lịch, thời lượng, đơn giá, yêu cầu và xác nhận nhận lớp.</li>
+<li><strong>BM-03 — Báo cáo sau buổi học:</strong> ngày giờ, điểm danh, nội dung, tiến độ, bài tập và vấn đề phát sinh.</li>
+<li><strong>BM-04 — Đề nghị nghỉ/đổi lịch/dạy bù:</strong> lý do, lớp, lịch cũ, lịch đề xuất, người duyệt và xác nhận học viên.</li>
+<li><strong>BM-05 — Bảng đối soát thù lao:</strong> buổi dạy, phút tính phí, đơn giá, thưởng/điều chỉnh, tổng tiền và xác nhận.</li>
+<li><strong>BM-06 — Phiếu đánh giá giảng dạy:</strong> tiêu chí, điểm số, minh chứng, phản hồi hai chiều và kế hoạch cải thiện.</li>
+<li><strong>BM-07 — Biên bản ghi nhận sự việc:</strong> thời điểm, diễn biến, người liên quan, tài liệu xác minh và hướng xử lý.</li>
+</ul></section>
+
+<section class="section" id="legal"><h2><span class="n">12</span>Lưu ý pháp lý và điều khoản thi hành</h2>
+<ul>
+<li>Quy chế nội bộ không thay thế hợp đồng lao động, hợp đồng dịch vụ/cộng tác, phụ lục thù lao hoặc các nghĩa vụ pháp lý phát sinh.</li>
+<li>Phân loại đúng quan hệ làm việc theo bản chất thực tế; không dùng tên gọi hợp đồng để né tránh nghĩa vụ bắt buộc.</li>
+<li>Đối với quan hệ lao động, cần rà soát các quy định về hợp đồng, tiền lương, thời giờ làm việc/nghỉ ngơi, bảo hiểm, thuế và kỷ luật lao động theo pháp luật hiện hành.</li>
+<li>Chính sách thưởng cần được công bố rõ ràng. Không dùng phạt tiền hoặc cắt lương thay cho xử lý kỷ luật lao động.</li>
+<li>Quy chế có hiệu lực từ ngày [điền ngày]. Trung tâm thông báo trước mọi sửa đổi và lưu phiên bản đã ban hành.</li>
+</ul>
+<h3>Văn bản tham khảo</h3>
+<ul>
+<li><a href="https://congbao.chinhphu.vn/tai-ve-van-ban-so-45-2019-qh14-30232-29070?format=pdf" target="_blank" rel="noopener">Bộ luật Lao động số 45/2019/QH14 — Công báo Chính phủ</a>, đặc biệt các quy định về hợp đồng lao động, tiền lương, thưởng và hành vi bị nghiêm cấm khi xử lý kỷ luật.</li>
+<li><a href="https://thuvienphapluat.vn/van-ban/Lao-dong-Tien-luong/Van-ban-hop-nhat-125-VBHN-VPQH-2025-Bo-luat-Lao-dong-so-45-2019-QH14-672381.aspx" target="_blank" rel="noopener">Văn bản hợp nhất 125/VBHN-VPQH năm 2025 — Bộ luật Lao động</a> (dùng để tra cứu nội dung hợp nhất; cần kiểm tra văn bản sửa đổi mới hơn tại thời điểm ký).</li>
+<li><a href="https://vanban.org/van-ban/nghi-dinh-145-2020-nd-cp-bo-luat-lao-dong-dieu-kien-lao-dong-quan-he-lao-dong" target="_blank" rel="noopener">Nghị định 145/2020/NĐ-CP</a> — quy định chi tiết và hướng dẫn thi hành một số nội dung của Bộ luật Lao động.</li>
+</ul>
+<div class="warn"><strong>Khuyến nghị trước khi ký:</strong> nhờ người có chuyên môn pháp lý/kế toán rà soát loại hợp đồng, nghĩa vụ thuế và bảo hiểm theo cách Trung tâm thực tế quản lý giáo viên. Đặc biệt, mức thù lao theo giờ trong tài liệu là khung ngân sách dự kiến, không thay thế việc kiểm tra mức lương tối thiểu và các nghĩa vụ bắt buộc nếu quan hệ được xác định là quan hệ lao động.</div>
+<p><strong>ĐẠI DIỆN TRUNG TÂM</strong><br>Họ tên: [điền] · Chức vụ: [điền] · Ngày ban hành: [điền]</p>
+</section>
+</main></div>
+<div class="footer">TEACHER & COLLABORATOR HANDBOOK · QUY CHẾ QUẢN LÝ GIÁO VIÊN · [TÊN TRUNG TÂM]</div>
+</div></body></html>

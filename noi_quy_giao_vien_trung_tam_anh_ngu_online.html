@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sổ tay nội quy & quy chế giáo viên | Trung tâm Anh ngữ Online</title>
+<style>
+:root{--navy:#142b4a;--blue:#245b91;--teal:#168b8a;--ink:#243247;--muted:#65748a;--line:#dce4ed;--bg:#f3f6fa;--paper:#fff;--pale:#eaf2fa;--gold:#d49a35;--red:#b84b4b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.72 "Segoe UI",Arial,sans-serif}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(20,43,74,.97);color:white;padding:12px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px;box-shadow:0 4px 18px #10233b24}
+.brand{font-weight:750;letter-spacing:.04em;font-size:13px}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{border:1px solid #ffffff55;color:white;background:#ffffff12;border-radius:8px;padding:8px 12px;cursor:pointer;font-weight:650}.actions button:hover{background:#ffffff28}
+.layout{max-width:1240px;margin:28px auto;padding:0 20px;display:grid;grid-template-columns:255px minmax(0,1fr);gap:24px}
+nav{position:sticky;top:76px;align-self:start;max-height:calc(100vh - 96px);overflow:auto;background:white;border:1px solid var(--line);border-radius:14px;padding:17px 14px;box-shadow:0 8px 24px #20344c08}
+nav .navtitle{font-size:11px;color:var(--muted);font-weight:800;letter-spacing:.13em;text-transform:uppercase;margin:3px 9px 10px}
+nav a{display:block;text-decoration:none;color:#42536a;padding:7px 9px;border-radius:7px;font-size:13px;line-height:1.4}nav a:hover{background:var(--pale);color:var(--blue)}
+main{min-width:0}.cover{background:linear-gradient(130deg,#142b4a 0%,#1f527e 68%,#168b8a 130%);color:white;border-radius:18px;padding:58px 54px;min-height:400px;position:relative;overflow:hidden;box-shadow:0 18px 40px #142b4a20}
+.cover:after{content:"";position:absolute;width:330px;height:330px;border:1px solid #ffffff26;border-radius:50%;right:-75px;top:-80px;box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06}
+.kicker{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#a9d8e7}.cover h1{font-size:clamp(32px,5vw,52px);line-height:1.12;max-width:720px;margin:18px 0}.cover p{max-width:620px;color:#dbe8f4;font-size:16px}.cover-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:38px;font-size:12px;color:#d1e0ed}.cover-meta span{border-top:1px solid #ffffff55;padding-top:9px;min-width:130px}
+.doc{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:42px 48px;margin-top:22px;box-shadow:0 8px 24px #20344c08}
+h2{font-size:25px;color:var(--navy);margin:0 0 20px;line-height:1.3}h3{font-size:18px;color:var(--blue);margin:27px 0 9px}h4{font-size:15px;color:var(--navy);margin:18px 0 6px}
+.chapter{display:flex;align-items:center;gap:12px;margin-bottom:20px}.num{background:var(--navy);color:white;border-radius:9px;width:39px;height:39px;display:grid;place-items:center;font-weight:800;flex:none}.chapter h2{margin:0}
+p{margin:8px 0 12px}ul,ol{padding-left:23px;margin:8px 0 15px}li{margin:5px 0}strong{color:#1c304a}
+.callout{border-left:4px solid var(--teal);background:#edf7f6;padding:13px 16px;border-radius:0 9px 9px 0;margin:16px 0}.warning{border-left-color:var(--gold);background:#fff8e9}.danger{border-left-color:var(--red);background:#fff1f1}
+table{border-collapse:collapse;width:100%;margin:14px 0 20px;font-size:13.5px}th{background:#eaf1f8;color:var(--navy);text-align:left;font-weight:750}th,td{border:1px solid var(--line);padding:10px 11px;vertical-align:top}tr:nth-child(even) td{background:#fbfcfe}
+.tag{display:inline-block;border-radius:30px;background:#e9f3f5;color:#146b70;padding:2px 9px;font-size:11px;font-weight:800;margin-right:5px}
+.small{font-size:12px;color:var(--muted)}.rule{border-top:1px solid var(--line);margin:25px 0}.checklist{list-style:none;padding:0}.checklist li{padding-left:27px;position:relative}.checklist li:before{content:"□";position:absolute;left:2px;color:var(--teal);font-size:18px;top:-2px}
+.signature{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:35px}.signbox{border:1px dashed #b8c6d6;border-radius:10px;padding:18px;min-height:130px}.signbox b{display:block;color:var(--navy);margin-bottom:55px}
+footer{text-align:center;color:#8390a2;font-size:12px;padding:28px}
+@media(max-width:900px){.layout{grid-template-columns:1fr}nav{position:relative;top:auto;max-height:240px}.doc{padding:28px 24px}.cover{padding:42px 30px}}
+@media(max-width:560px){.topbar{align-items:flex-start;flex-direction:column}.layout{padding:0 12px;margin:14px auto}.doc{padding:24px 17px}.cover{padding:34px 23px}.signature{grid-template-columns:1fr}table{font-size:12px}th,td{padding:7px}}
+@media print{body{background:white;font-size:11pt}.topbar,nav,.actions{display:none!important}.layout{display:block;max-width:none;margin:0;padding:0}.cover,.doc{box-shadow:none;border:0;border-radius:0;margin:0;break-inside:avoid}.cover{min-height:90vh;display:flex;flex-direction:column;justify-content:center;print-color-adjust:exact;-webkit-print-color-adjust:exact}.doc{padding:18mm 16mm;break-before:page}.chapter,h2,h3{break-after:avoid}table{break-inside:avoid}a{color:inherit;text-decoration:none}footer{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">TEACHER HANDBOOK · ONLINE ENGLISH CENTER</div>
+  <div class="actions">
+    <button onclick="window.print()">In / Lưu PDF</button>
+    <button onclick="document.getElementById('toc').scrollIntoView({behavior:'smooth'})">Mục lục</button>
+  </div>
+</header>
+<div class="layout">
+<nav id="toc">
+  <div class="navtitle">Nội dung tài liệu</div>
+  <a href="#preamble">Thông tin & phạm vi</a>
+  <a href="#c1">01. Nguyên tắc chung</a><a href="#c2">02. Tác phong & đạo đức</a>
+  <a href="#c3">03. Chuẩn bị trước giờ dạy</a><a href="#c4">04. Quy định trong giờ dạy</a>
+  <a href="#c5">05. Công việc sau giờ dạy</a><a href="#c6">06. Chuyên môn & chất lượng</a>
+  <a href="#c7">07. Quản lý lớp & học viên</a><a href="#c8">08. Lịch dạy & chuyên cần</a>
+  <a href="#c9">09. Giao tiếp & báo cáo</a><a href="#c10">10. Bảo mật & an toàn số</a>
+  <a href="#c11">11. Đánh giá & xử lý vi phạm</a><a href="#c12">12. Cam kết & hiệu lực</a>
+  <a href="#appendix">Phụ lục biểu mẫu</a>
+</nav>
+<main>
+<section class="cover">
+  <div class="kicker">QUY CHUẨN VẬN HÀNH & GIẢNG DẠY</div>
+  <h1>NỘI QUY &<br>QUY CHẾ GIÁO VIÊN</h1>
+  <p>Sổ tay hướng dẫn trách nhiệm, quy trình làm việc và tiêu chuẩn chất lượng dành cho đội ngũ giáo viên tại Trung tâm Anh ngữ Online.</p>
+  <div class="cover-meta"><span>PHIÊN BẢN<br><b>01.0 · DỰ THẢO ÁP DỤNG</b></span><span>ĐỐI TƯỢNG<br><b>GIÁO VIÊN & CỘNG TÁC VIÊN</b></span><span>THỜI LƯỢNG CHUẨN<br><b>60 PHÚT / BUỔI</b></span></div>
+</section>
+
+<section class="doc" id="preamble">
+  <div class="chapter"><div class="num">i</div><h2>Thông tin và phạm vi áp dụng</h2></div>
+  <p>Tài liệu này quy định những nguyên tắc và tiêu chuẩn tối thiểu mà giáo viên phải tuân thủ trong quá trình cộng tác, giảng dạy và phối hợp với Trung tâm. Mục tiêu là bảo đảm trải nghiệm học tập nhất quán, an toàn, hiệu quả và chuyên nghiệp cho học viên.</p>
+  <table><tr><th>Hạng mục</th><th>Quy định áp dụng</th></tr>
+  <tr><td>Đối tượng</td><td>Toàn bộ giáo viên chính thức, bán thời gian và cộng tác viên giảng dạy.</td></tr>
+  <tr><td>Học viên</td><td>Trẻ em 6–11 tuổi, học sinh THCS/THPT và người học trưởng thành.</td></tr>
+  <tr><td>Mô hình lớp</td><td>Lớp 1-1, nhóm nhỏ và nhóm lớn theo phân công.</td></tr>
+  <tr><td>Thời lượng</td><td>60 phút/buổi, trừ trường hợp có xác nhận khác từ quản lý.</td></tr>
+  <tr><td>Kênh làm việc</td><td>Nền tảng học trực tuyến, nhóm/kênh liên lạc và hệ thống quản lý do Trung tâm chỉ định.</td></tr>
+  <tr><td>Nguyên tắc ưu tiên</td><td>An toàn học viên → chất lượng giảng dạy → tính đúng giờ → quy trình báo cáo.</td></tr></table>
+  <div class="callout warning"><strong>Lưu ý khi ban hành:</strong> Trung tâm cần điền tên pháp lý, thông tin liên hệ, nền tảng sử dụng, người phụ trách, ngày hiệu lực và các chính sách tài chính cụ thể trước khi ký xác nhận. Nội dung về tiền lương, khấu trừ, chấm dứt hợp tác và xử lý dữ liệu cần được đối chiếu với hợp đồng và quy định pháp luật hiện hành.</div>
+</section>
+
+<section class="doc" id="c1">
+  <div class="chapter"><div class="num">01</div><h2>Nguyên tắc chung và trách nhiệm giáo viên</h2></div>
+  <h3>1.1. Nguyên tắc làm việc</h3>
+  <ul><li>Tuân thủ phân công, lịch dạy, chương trình, giáo trình và hướng dẫn chuyên môn đã được duyệt.</li><li>Đặt lợi ích học tập, sự an toàn và quyền riêng tư của học viên lên hàng đầu.</li><li>Trung thực trong điểm danh, nhận xét, báo cáo, xác nhận buổi dạy và phản ánh sự cố.</li><li>Chủ động phối hợp với quản lý học thuật, điều phối lớp và phụ huynh/học viên theo đúng thẩm quyền.</li><li>Không tự ý thay đổi học phí, lịch học, chính sách, nội dung cam kết hoặc thỏa thuận dịch vụ với học viên.</li></ul>
+  <h3>1.2. Trách nhiệm cốt lõi</h3>
+  <table><tr><th>Nhóm trách nhiệm</th><th>Yêu cầu</th></tr>
+  <tr><td>Giảng dạy</td><td>Dạy đúng lớp, đúng nội dung, đủ thời lượng; điều chỉnh phương pháp theo trình độ và độ tuổi.</td></tr>
+  <tr><td>Quản lý lớp</td><td>Điểm danh, duy trì tương tác, kiểm soát hành vi và bảo đảm mọi học viên có cơ hội tham gia.</td></tr>
+  <tr><td>Theo dõi tiến bộ</td><td>Ghi nhận mức độ hoàn thành mục tiêu, lỗi phổ biến, điểm mạnh và nội dung cần hỗ trợ.</td></tr>
+  <tr><td>Phối hợp</td><td>Phản hồi yêu cầu công việc trong thời gian hợp lý; báo sớm các vấn đề ảnh hưởng đến lớp.</td></tr>
+  <tr><td>Phát triển chuyên môn</td><td>Tham gia đào tạo, dự giờ, họp chuyên môn và hoạt động đánh giá khi được thông báo.</td></tr></table>
+</section>
+
+<section class="doc" id="c2">
+  <div class="chapter"><div class="num">02</div><h2>Tác phong, hình ảnh và đạo đức nghề nghiệp</h2></div>
+  <h3>2.1. Hình ảnh khi lên lớp</h3>
+  <ul><li>Trang phục lịch sự, gọn gàng, phù hợp môi trường giáo dục; tránh trang phục phản cảm hoặc có thông điệp không phù hợp.</li><li>Không gian dạy đủ ánh sáng, yên tĩnh, phông nền phù hợp; hạn chế người khác đi lại hoặc xuất hiện trong khung hình.</li><li>Bật camera trong giờ dạy, trừ khi có sự cố kỹ thuật hoặc được quản lý chấp thuận.</li><li>Kiểm tra tên hiển thị, ảnh đại diện và thiết bị trước giờ học; sử dụng tên nhận diện thống nhất theo hướng dẫn.</li></ul>
+  <h3>2.2. Ứng xử với học viên</h3>
+  <ul><li>Tôn trọng, kiên nhẫn, khích lệ; không chế giễu, mỉa mai, quát mắng, đe dọa hoặc làm học viên xấu hổ.</li><li>Không phân biệt đối xử vì năng lực, giới tính, hoàn cảnh, giọng nói, khuyết điểm hay tốc độ tiếp thu.</li><li>Không sử dụng hình phạt gây tổn thương, ép buộc hoặc tạo áp lực quá mức.</li><li>Với học viên nhỏ tuổi, duy trì giao tiếp phù hợp lứa tuổi và thực hiện quy trình bảo vệ trẻ em của Trung tâm.</li></ul>
+  <h3>2.3. Hành vi không được phép</h3>
+  <ul><li>Sử dụng rượu bia, chất kích thích hoặc hút thuốc trong khi giảng dạy.</li><li>Làm việc riêng, chơi game, lướt mạng xã hội, ăn uống gây mất tập trung trong giờ học.</li><li>Gợi ý học viên học riêng, chuyển sang trung tâm khác hoặc giao dịch ngoài hệ thống khi chưa được Trung tâm cho phép.</li><li>Nhận tiền, quà tặng có giá trị hoặc lợi ích cá nhân có thể ảnh hưởng đến tính minh bạch trong công việc mà không báo quản lý.</li><li>Đăng tải hình ảnh, video, thông tin lớp học hoặc học viên lên mạng xã hội khi chưa có sự cho phép hợp lệ.</li></ul>
+</section>
+
+<section class="doc" id="c3">
+  <div class="chapter"><div class="num">03</div><h2>Quy trình chuẩn bị trước giờ dạy</h2></div>
+  <p>Giáo viên cần có mặt trong phòng học trực tuyến trước giờ bắt đầu tối thiểu <strong>5 phút</strong> để kiểm tra kỹ thuật và sẵn sàng đón học viên.</p>
+  <h3>3.1. Checklist bắt buộc</h3>
+  <ul class="checklist"><li>Kiểm tra lịch, tên lớp, danh sách học viên và thời lượng buổi học.</li><li>Đọc mục tiêu bài học, giáo án/tài liệu và ghi chú từ buổi trước.</li><li>Kiểm tra máy tính, camera, micro, tai nghe, kết nối Internet và nguồn điện.</li><li>Mở sẵn slide, tài liệu, video, trò chơi hoặc đường dẫn cần dùng.</li><li>Kiểm tra quyền truy cập, âm thanh chia sẻ màn hình và các liên kết.</li><li>Chuẩn bị phương án dự phòng khi mất kết nối hoặc nền tảng gặp sự cố.</li><li>Đảm bảo không gian dạy phù hợp, thông báo cho người xung quanh tránh làm gián đoạn.</li></ul>
+  <h3>3.2. Nếu có sự cố trước giờ học</h3>
+  <p>Giáo viên báo ngay cho điều phối/quản lý qua kênh quy định, nêu rõ lớp bị ảnh hưởng, tình trạng, thời gian dự kiến khắc phục và phương án đề xuất. Không tự ý hủy buổi hoặc nhờ người khác dạy thay.</p>
+  <div class="callout"><strong>Chuẩn sẵn sàng:</strong> Đúng lớp – đúng tài liệu – thiết bị hoạt động – không gian phù hợp – mục tiêu buổi học rõ ràng.</div>
+</section>
+
+<section class="doc" id="c4">
+  <div class="chapter"><div class="num">04</div><h2>Quy định trong giờ giảng dạy</h2></div>
+  <h3>4.1. Cấu trúc buổi học 60 phút</h3>
+  <p>Giáo viên bám sát giáo án được duyệt. Với bài học cần cấu trúc chuẩn, có thể áp dụng khung sau và điều chỉnh theo độ tuổi, trình độ, mục tiêu bài học:</p>
+  <table><tr><th>Thời lượng</th><th>Giai đoạn</th><th>Yêu cầu</th></tr>
+  <tr><td>5 phút</td><td>Warm-up</td><td>Chào hỏi, tạo kết nối, ôn nhanh kiến thức cũ, dẫn nhập chủ đề.</td></tr>
+  <tr><td>20 phút</td><td>Input</td><td>Giới thiệu từ vựng, cấu trúc, phát âm hoặc kiến thức trọng tâm; làm mẫu rõ ràng.</td></tr>
+  <tr><td>20 phút</td><td>Practice</td><td>Luyện tập có hướng dẫn, sửa lỗi, tăng dần mức độ độc lập.</td></tr>
+  <tr><td>12 phút</td><td>Production</td><td>Học viên vận dụng ngôn ngữ để nói, viết, giải quyết nhiệm vụ hoặc trình bày.</td></tr>
+  <tr><td>3 phút</td><td>Wrap-up</td><td>Ôn mục tiêu, phản hồi ngắn, giao nhiệm vụ tiếp theo và kết thúc đúng giờ.</td></tr></table>
+  <h3>4.2. Tiêu chuẩn triển khai</h3>
+  <ul><li>Bắt đầu và kết thúc đúng lịch; không rút ngắn buổi học vì lý do cá nhân.</li><li>Nêu mục tiêu hoặc nhiệm vụ để học viên hiểu mình sẽ học gì.</li><li>Giải thích ngắn gọn, kiểm tra mức độ hiểu thay vì chỉ hỏi “Do you understand?”.</li><li>Tạo cơ hội cho học viên thực hành; tránh giáo viên nói liên tục trong phần lớn thời gian.</li><li>Sửa lỗi có chọn lọc, tích cực và phù hợp; không ngắt lời liên tục khi học viên đang diễn đạt.</li><li>Không bỏ mặc học viên trong phòng học; nếu cần rời đi vì lý do khẩn cấp, phải thông báo và có phương án an toàn.</li><li>Không tự ý ghi hình, ghi âm, chụp màn hình hoặc chia sẻ nội dung buổi học.</li></ul>
+  <h3>4.3. Quy định theo mô hình lớp</h3>
+  <table><tr><th>Mô hình</th><th>Yêu cầu trọng tâm</th></tr>
+  <tr><td><strong>1-1</strong></td><td>Cá nhân hóa tốc độ và hoạt động; theo dõi sát mục tiêu riêng; duy trì tương tác hai chiều, không biến buổi học thành bài giảng một chiều.</td></tr>
+  <tr><td><strong>Nhóm nhỏ</strong></td><td>Phân bổ lượt nói đồng đều; dùng hoạt động cặp/nhóm; theo dõi tiến độ từng học viên; tránh để một học viên chiếm toàn bộ thời lượng.</td></tr>
+  <tr><td><strong>Nhóm lớn</strong></td><td>Đặt quy tắc lớp rõ ràng; dùng câu hỏi kiểm tra nhanh, chia nhóm và gọi tên luân phiên; kiểm soát thời gian và mức độ tham gia.</td></tr></table>
+  <h3>4.4. Khi học viên vắng mặt hoặc vào muộn</h3>
+  <ul><li>Điểm danh theo thời điểm bắt đầu; ghi nhận giờ vào lớp nếu học viên đến muộn.</li><li>Chờ theo quy trình của Trung tâm; trong thời gian chờ, kiểm tra lại thông tin và báo điều phối nếu cần.</li><li>Không tự ý kết luận buổi học được tính/không tính hoặc cam kết học bù; việc này do bộ phận có thẩm quyền xác nhận.</li></ul>
+</section>
+
+<section class="doc" id="c5">
+  <div class="chapter"><div class="num">05</div><h2>Công việc sau giờ dạy</h2></div>
+  <p>Trong vòng <strong>15 phút sau khi kết thúc buổi học</strong> (hoặc theo thời hạn hệ thống quy định), giáo viên hoàn thành các đầu việc sau:</p>
+  <ul class="checklist"><li>Cập nhật điểm danh chính xác: có mặt, đi muộn, vắng có phép/không phép theo dữ liệu được xác nhận.</li><li>Ghi nhận nội dung đã dạy và mức độ hoàn thành mục tiêu.</li><li>Viết nhận xét ngắn, cụ thể về điểm mạnh và nội dung cần cải thiện.</li><li>Giao bài tập về nhà theo đúng định hướng và khối lượng được duyệt.</li><li>Báo ngay các tình huống bất thường: sự cố kỹ thuật, hành vi gây gián đoạn, dấu hiệu học viên gặp khó khăn.</li><li>Đóng tài liệu, thoát khỏi tài khoản hoặc phòng học an toàn; không để lộ dữ liệu học viên.</li></ul>
+  <h3>5.1. Tiêu chuẩn nhận xét buổi học</h3>
+  <p>Nhận xét cần khách quan, có dẫn chứng và có định hướng. Tránh nhận xét chung chung như “tốt”, “chưa tốt”, “lười”. Nên ghi rõ học viên làm được gì, còn vướng ở đâu và bước tiếp theo là gì.</p>
+  <div class="callout"><strong>Ví dụ:</strong> “Học viên nhận biết đúng 8/10 từ vựng chủ đề Food; sử dụng được mẫu câu ‘I like…’ trong câu đơn. Cần luyện thêm âm cuối /s/ và trả lời câu hỏi bằng câu đầy đủ.”</div>
+</section>
+
+<section class="doc" id="c6">
+  <div class="chapter"><div class="num">06</div><h2>Tiêu chuẩn chuyên môn và chất lượng giảng dạy</h2></div>
+  <h3>6.1. Năng lực chuyên môn</h3>
+  <ul><li>Sử dụng tiếng Anh chính xác, phát âm rõ ràng, diễn đạt phù hợp trình độ người học.</li><li>Nắm mục tiêu khóa học, chuẩn đầu ra, nội dung giáo trình và tiến độ chương trình được giao.</li><li>Biết lựa chọn phương pháp phù hợp với trẻ em, thiếu niên và người lớn.</li><li>Thiết kế hoạt động có mục đích; không sử dụng trò chơi chỉ để lấp thời gian.</li><li>Không dạy sai kiến thức khi chưa chắc chắn; chủ động kiểm tra và phản hồi lại sau khi xác minh.</li></ul>
+  <h3>6.2. Phân hóa theo nhóm học viên</h3>
+  <table><tr><th>Nhóm</th><th>Định hướng</th><th>Lưu ý</th></tr>
+  <tr><td>Trẻ 6–11 tuổi</td><td>Trực quan, vận động, trò chơi có mục tiêu, khen ngợi cụ thể, nhiệm vụ ngắn.</td><td>Ưu tiên an toàn, ngôn ngữ tích cực, nhịp độ linh hoạt; bài tập nhẹ khoảng 10–15 phút/ngày nếu chương trình yêu cầu.</td></tr>
+  <tr><td>THCS/THPT</td><td>Kết hợp giao tiếp, nền tảng ngữ pháp, kỹ năng học thuật và mục tiêu kiểm tra.</td><td>Tôn trọng người học; tránh phương pháp quá trẻ con hoặc gây áp lực.</td></tr>
+  <tr><td>Người lớn</td><td>Gắn nội dung với nhu cầu thực tế, công việc, giao tiếp và mục tiêu cá nhân.</td><td>Thống nhất kỳ vọng, tiến độ và cách phản hồi; tôn trọng thời gian người học.</td></tr></table>
+  <h3>6.3. Dự giờ và cải thiện chất lượng</h3>
+  <p>Giáo viên có trách nhiệm tham gia dự giờ, nhận phản hồi, đào tạo nội bộ và thực hiện kế hoạch cải thiện khi được yêu cầu hợp lý. Không tự ý từ chối đánh giá chuyên môn hoặc gây ảnh hưởng đến hoạt động kiểm soát chất lượng.</p>
+</section>
+
+<section class="doc" id="c7">
+  <div class="chapter"><div class="num">07</div><h2>Quản lý lớp, học viên và bảo vệ trẻ em</h2></div>
+  <h3>7.1. Quản lý hành vi trong lớp</h3>
+  <ul><li>Thiết lập quy tắc lớp ngắn gọn: bật/tắt micro đúng lúc, giơ tay hoặc xin lượt, tôn trọng người nói, tham gia hoạt động.</li><li>Khi học viên mất tập trung, nhắc nhở bình tĩnh, chuyển hoạt động hoặc trao đổi riêng qua kênh phù hợp.</li><li>Không tranh cãi, đổ lỗi hoặc đối đầu với học viên/phụ huynh trong giờ học.</li><li>Nếu hành vi lặp lại ảnh hưởng lớp, ghi nhận sự việc và báo quản lý để phối hợp.</li></ul>
+  <h3>7.2. Ranh giới nghề nghiệp</h3>
+  <ul><li>Không trao đổi nội dung nhạy cảm, riêng tư hoặc không phù hợp với học viên nhỏ tuổi.</li><li>Không kết bạn, nhắn tin riêng hoặc gọi riêng học viên ngoài kênh được Trung tâm phê duyệt, đặc biệt với học viên dưới 18 tuổi.</li><li>Không yêu cầu học viên cung cấp địa chỉ nhà, mật khẩu, thông tin tài chính hoặc dữ liệu cá nhân không cần thiết.</li><li>Không gặp trực tiếp học viên ngoài hoạt động do Trung tâm tổ chức và phê duyệt.</li></ul>
+  <h3>7.3. Tình huống cần báo ngay</h3>
+  <p>Báo quản lý ngay khi phát hiện dấu hiệu bắt nạt, quấy rối, đe dọa, nội dung không phù hợp, nguy cơ tự gây hại, tiết lộ thông tin riêng tư hoặc bất kỳ tình huống nào khiến giáo viên lo ngại về sự an toàn của học viên. Giáo viên không tự điều tra, hứa giữ bí mật tuyệt đối hoặc tự xử lý vượt thẩm quyền.</p>
+  <div class="callout danger"><strong>Nguyên tắc bảo vệ:</strong> An toàn của học viên luôn được ưu tiên. Ghi nhận sự việc bằng mô tả khách quan, lưu bằng chứng theo hướng dẫn và chuyển ngay cho người phụ trách.</div>
+</section>
+
+<section class="doc" id="c8">
+  <div class="chapter"><div class="num">08</div><h2>Lịch dạy, chuyên cần và thay đổi ca</h2></div>
+  <h3>8.1. Đi muộn, nghỉ dạy và đổi lịch</h3>
+  <ul><li>Giáo viên phải chủ động theo dõi lịch dạy đã xác nhận.</li><li>Nếu có nguy cơ đi muộn hoặc không thể dạy, báo điều phối/quản lý ngay khi biết; không đợi đến sát giờ nếu đã có thể dự báo.</li><li>Chỉ đổi ca, hủy ca hoặc nhờ dạy thay khi có chấp thuận của người phụ trách.</li><li>Giáo viên dạy thay phải được Trung tâm xác nhận đủ năng lực, nhận đủ thông tin lớp và tài liệu trước khi nhận lớp.</li><li>Không tự ý thỏa thuận lịch học bù, hoàn phí hoặc quyền lợi với học viên/phụ huynh.</li></ul>
+  <h3>8.2. Quy trình báo nghỉ</h3>
+  <ol><li>Nhắn người phụ trách qua kênh chính thức, ghi rõ lớp, thời gian, lý do ở mức cần thiết.</li><li>Đề xuất phương án: đổi lịch, dạy bù hoặc hỗ trợ giáo viên thay thế.</li><li>Chờ xác nhận; cập nhật lại lịch sau khi được duyệt.</li><li>Bàn giao giáo án, tiến độ và lưu ý học viên nếu có người dạy thay.</li></ol>
+  <h3>8.3. Sự cố kỹ thuật trong giờ</h3>
+  <p>Thử kết nối lại và chuyển sang phương án dự phòng đã thống nhất. Đồng thời báo điều phối. Không tự kết thúc buổi học hoặc tự xác nhận thời lượng hoàn thành khi chưa có hướng dẫn.</p>
+</section>
+
+<section class="doc" id="c9">
+  <div class="chapter"><div class="num">09</div><h2>Giao tiếp, phối hợp và chế độ báo cáo</h2></div>
+  <h3>9.1. Giao tiếp nội bộ</h3>
+  <ul><li>Sử dụng nhóm/kênh chính thức; trao đổi rõ ràng, lịch sự, đúng trọng tâm.</li><li>Phản hồi thông báo liên quan trực tiếp đến lịch dạy và lớp học trong thời gian hợp lý; trường hợp khẩn cấp cần xác nhận đã nhận thông tin.</li><li>Không phát tán thông tin nội bộ, tranh luận công khai gây ảnh hưởng uy tín đồng nghiệp hoặc Trung tâm.</li><li>Khi có bất đồng, trao đổi trực tiếp với quản lý theo quy trình; không lôi kéo học viên/phụ huynh vào tranh chấp nội bộ.</li></ul>
+  <h3>9.2. Báo cáo tối thiểu</h3>
+  <table><tr><th>Báo cáo</th><th>Thời điểm</th><th>Nội dung</th></tr>
+  <tr><td>Báo cáo buổi học</td><td>Sau mỗi buổi</td><td>Điểm danh, nội dung, mức độ hoàn thành, nhận xét, bài tập.</td></tr>
+  <tr><td>Báo cáo sự cố</td><td>Ngay khi phát sinh</td><td>Thời gian, lớp, diễn biến khách quan, ảnh hưởng, biện pháp đã thực hiện.</td></tr>
+  <tr><td>Đánh giá tiến độ</td><td>Theo chu kỳ do Trung tâm quy định</td><td>Tiến bộ, điểm cần cải thiện, đề xuất hỗ trợ hoặc điều chỉnh.</td></tr>
+  <tr><td>Bàn giao lớp</td><td>Khi đổi giáo viên/kết thúc phân công</td><td>Tiến độ, mục tiêu, tài liệu, đặc điểm học tập và lưu ý cần thiết.</td></tr></table>
+</section>
+
+<section class="doc" id="c10">
+  <div class="chapter"><div class="num">10</div><h2>Bảo mật thông tin và an toàn số</h2></div>
+  <h3>10.1. Thông tin cần bảo mật</h3>
+  <ul><li>Họ tên, hình ảnh, giọng nói, thông tin liên hệ, kết quả học tập và lịch học của học viên.</li><li>Thông tin phụ huynh, dữ liệu thanh toán, danh sách lớp và thông tin liên hệ nội bộ.</li><li>Giáo trình, slide, tài liệu độc quyền, quy trình, biểu mẫu, dữ liệu vận hành và thông tin kinh doanh.</li><li>Tài khoản, mật khẩu, đường dẫn phòng học và quyền truy cập hệ thống.</li></ul>
+  <h3>10.2. Quy tắc sử dụng dữ liệu</h3>
+  <ul><li>Chỉ truy cập dữ liệu cần thiết để thực hiện nhiệm vụ được giao.</li><li>Không tải, sao chép, chuyển tiếp hoặc lưu dữ liệu học viên vào thiết bị/tài khoản cá nhân nếu chưa được cho phép.</li><li>Không chia sẻ mật khẩu; bật xác thực bảo mật khi hệ thống hỗ trợ.</li><li>Không dùng tài liệu, hình ảnh hoặc nội dung có bản quyền trái phép.</li><li>Khi gửi nhầm dữ liệu hoặc nghi ngờ lộ tài khoản, báo ngay quản lý và làm theo hướng dẫn khắc phục.</li></ul>
+  <div class="callout warning"><strong>Rời khỏi Trung tâm:</strong> Giáo viên phải bàn giao tài liệu, hoàn trả quyền truy cập và ngừng sử dụng dữ liệu nội bộ theo hướng dẫn. Nghĩa vụ bảo mật tiếp tục áp dụng sau khi kết thúc hợp tác theo thỏa thuận và quy định pháp luật.</div>
+</section>
+
+<section class="doc" id="c11">
+  <div class="chapter"><div class="num">11</div><h2>Đánh giá hiệu quả và xử lý vi phạm</h2></div>
+  <h3>11.1. Khung đánh giá giáo viên</h3>
+  <p>Trung tâm đánh giá định kỳ dựa trên dữ liệu lớp học, phản hồi, dự giờ và mức độ tuân thủ quy trình. Trọng số dưới đây là khung đề xuất, có thể được điều chỉnh và công bố trước khi áp dụng:</p>
+  <table><tr><th>Tiêu chí</th><th>Trọng số tham khảo</th><th>Minh chứng</th></tr>
+  <tr><td>Chất lượng chuyên môn & phương pháp</td><td>30%</td><td>Dự giờ, độ chính xác, triển khai mục tiêu, khả năng sửa lỗi.</td></tr>
+  <tr><td>Tiến bộ & mức độ tham gia của học viên</td><td>25%</td><td>Bài làm, mức độ tương tác, tiến độ và đánh giá định kỳ.</td></tr>
+  <tr><td>Đúng giờ & chuyên cần</td><td>20%</td><td>Lịch dạy, log lớp, thông báo nghỉ/đổi ca.</td></tr>
+  <tr><td>Báo cáo & tuân thủ quy trình</td><td>15%</td><td>Điểm danh, nhận xét, cập nhật dữ liệu đúng hạn.</td></tr>
+  <tr><td>Thái độ & phối hợp</td><td>10%</td><td>Phản hồi nội bộ, giao tiếp, tiếp nhận góp ý.</td></tr></table>
+  <h3>11.2. Phân loại mức độ vi phạm</h3>
+  <table><tr><th>Mức độ</th><th>Ví dụ minh họa</th><th>Hướng xử lý tham khảo</th></tr>
+  <tr><td><strong>Nhắc nhở</strong></td><td>Quên cập nhật báo cáo lần đầu; sai sót hành chính nhỏ, chưa gây ảnh hưởng đáng kể.</td><td>Nhắc nhở, hướng dẫn và yêu cầu hoàn thiện.</td></tr>
+  <tr><td><strong>Vi phạm lặp lại / trung bình</strong></td><td>Đi muộn nhiều lần; báo cáo thiếu; tự ý thay đổi hoạt động hoặc không tuân thủ quy trình.</td><td>Lập biên bản, trao đổi cải thiện, theo dõi trong thời hạn cụ thể.</td></tr>
+  <tr><td><strong>Nghiêm trọng</strong></td><td>Tự ý bỏ lớp; gian lận điểm danh; xúc phạm học viên; tiết lộ dữ liệu; tự ý thu tiền hoặc lôi kéo học viên.</td><td>Tạm dừng phân công để xác minh; xem xét chấm dứt hợp tác theo hợp đồng và quy định áp dụng.</td></tr>
+  <tr><td><strong>Đặc biệt nghiêm trọng</strong></td><td>Hành vi xâm hại, quấy rối, đe dọa an toàn học viên hoặc cố ý phát tán dữ liệu nhạy cảm.</td><td>Ưu tiên bảo vệ người học, báo người có thẩm quyền và xử lý theo quy định pháp luật/hợp đồng.</td></tr></table>
+  <h3>11.3. Nguyên tắc xử lý</h3>
+  <ul><li>Khách quan, có bằng chứng, cho giáo viên cơ hội giải trình và bảo đảm tính bảo mật.</li><li>Xem xét mức độ, hậu quả, tần suất, nguyên nhân và lịch sử tuân thủ.</li><li>Biện pháp xử lý phải phù hợp hợp đồng và quy định pháp luật; không tự đặt ra khoản phạt tiền hoặc khấu trừ thu nhập trái quy định.</li><li>Ghi nhận kết quả xử lý và kế hoạch khắc phục bằng văn bản khi cần thiết.</li></ul>
+  <h3>11.4. Cơ chế cải thiện</h3>
+  <p>Với vấn đề chuyên môn hoặc hiệu suất, quản lý có thể lập kế hoạch cải thiện gồm: vấn đề cần khắc phục, tiêu chuẩn kỳ vọng, hỗ trợ được cung cấp, thời hạn đánh giá lại và kết quả cần đạt. Trường hợp liên quan an toàn học viên hoặc bảo mật có thể cần biện pháp bảo vệ/tạm dừng phù hợp trong thời gian xác minh.</p>
+</section>
+
+<section class="doc" id="c12">
+  <div class="chapter"><div class="num">12</div><h2>Cam kết thực hiện và hiệu lực</h2></div>
+  <p>Mỗi giáo viên có trách nhiệm đọc, hiểu và tuân thủ nội quy này cùng hợp đồng/thỏa thuận cộng tác, quy trình chuyên môn và các thông báo hợp lệ của Trung tâm.</p>
+  <ul><li>Giáo viên xác nhận đã được phổ biến các kênh liên hệ, quy trình báo sự cố và người phụ trách.</li><li>Mọi thay đổi quan trọng của nội quy cần được Trung tâm thông báo và lưu phiên bản cập nhật.</li><li>Nếu có điểm chưa rõ hoặc mâu thuẫn với hợp đồng/quy định pháp luật, giáo viên cần hỏi quản lý trước khi thực hiện; văn bản có giá trị pháp lý và quy định bắt buộc được ưu tiên áp dụng.</li></ul>
+  <div class="signature"><div class="signbox"><b>ĐẠI DIỆN TRUNG TÂM</b>Họ tên: ........................................<br>Ngày: ........ / ........ / ........</div><div class="signbox"><b>GIÁO VIÊN XÁC NHẬN</b>Họ tên: ........................................<br>Ngày: ........ / ........ / ........</div></div>
+</section>
+
+<section class="doc" id="appendix">
+  <div class="chapter"><div class="num">A</div><h2>Phụ lục – Biểu mẫu vận hành đề xuất</h2></div>
+  <h3>Biểu mẫu 01 · Báo cáo sau buổi học</h3>
+  <table><tr><th>Trường thông tin</th><th>Nội dung điền</th></tr>
+  <tr><td>Ngày / Giờ / Mã lớp</td><td>................................................................................</td></tr>
+  <tr><td>Giáo viên / Học viên</td><td>................................................................................</td></tr>
+  <tr><td>Điểm danh</td><td>................................................................................</td></tr>
+  <tr><td>Nội dung đã dạy</td><td>................................................................................</td></tr>
+  <tr><td>Mục tiêu đạt được</td><td>................................................................................</td></tr>
+  <tr><td>Điểm mạnh / Khó khăn</td><td>................................................................................</td></tr>
+  <tr><td>Bài tập về nhà</td><td>................................................................................</td></tr>
+  <tr><td>Vấn đề cần quản lý hỗ trợ</td><td>................................................................................</td></tr></table>
+  <h3>Biểu mẫu 02 · Báo cáo sự cố</h3>
+  <table><tr><th>Trường thông tin</th><th>Nội dung điền</th></tr>
+  <tr><td>Thời gian / Lớp</td><td>................................................................................</td></tr>
+  <tr><td>Loại sự cố</td><td>□ Kỹ thuật　□ Học viên　□ Lịch dạy　□ An toàn　□ Khác</td></tr>
+  <tr><td>Mô tả khách quan</td><td>................................................................................</td></tr>
+  <tr><td>Ảnh hưởng đến buổi học</td><td>................................................................................</td></tr>
+  <tr><td>Biện pháp đã thực hiện</td><td>................................................................................</td></tr>
+  <tr><td>Đề xuất / Hỗ trợ cần thiết</td><td>................................................................................</td></tr></table>
+  <h3>Biểu mẫu 03 · Checklist dự giờ / đánh giá</h3>
+  <ul class="checklist"><li>Giáo viên bắt đầu đúng giờ, chuẩn bị đầy đủ.</li><li>Mục tiêu buổi học rõ ràng, phù hợp trình độ.</li><li>Kiến thức chính xác, hướng dẫn dễ hiểu.</li><li>Học viên được tham gia và thực hành tích cực.</li><li>Giáo viên quản lý thời gian và lớp hiệu quả.</li><li>Phản hồi, sửa lỗi mang tính xây dựng.</li><li>Kết thúc đúng giờ, giao nhiệm vụ phù hợp.</li><li>Hoàn thành điểm danh và báo cáo sau buổi học.</li></ul>
+  <div class="rule"></div>
+  <p class="small"><strong>Thông tin cần hoàn thiện trước khi ban hành chính thức:</strong> Tên trung tâm; người quản lý/phụ trách; kênh báo nghỉ và báo sự cố; nền tảng dạy học; thời hạn báo nghỉ; thời hạn phản hồi; quy trình dự giờ; chu kỳ đánh giá; chính sách thanh toán và các điều khoản dẫn chiếu trong hợp đồng.</p>
+</section>
+<footer>TEACHER HANDBOOK · TÀI LIỆU NỘI BỘ · VUI LÒNG KHÔNG SAO CHÉP HOẶC PHÁT TÁN KHI CHƯA ĐƯỢC PHÉP</footer>
+</main>
+</div>
+</body>
+</html>
